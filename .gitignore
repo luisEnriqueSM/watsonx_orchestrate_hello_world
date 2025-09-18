@@ -1,0 +1,105 @@
+# =========================
+# SO / editor
+# =========================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# =========================
+# Python básico
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Entornos virtuales
+.venv/
+.venv*/
+.venv-wxo/
+env/
+venv/
+
+# Distribución / empaquetado
+build/
+dist/
+pip-wheel-metadata/
+*.egg-info/
+.eggs/
+*.egg
+.installed.cfg
+
+# Control de versiones de Python
+.python-version
+__pypackages__/
+
+# =========================
+# Testing / Coverage
+# =========================
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# =========================
+# Tipado / linters / caches
+# =========================
+.mypy_cache/
+.pytype/
+.pyre/
+.ruff_cache/
+.cache/
+
+# =========================
+# Notebooks
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# IDE / Proyecto
+# =========================
+.vscode/
+.idea/
+*.iml
+
+# =========================
+# Config / credenciales
+# =========================
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# =========================
+# Logs / runtime
+# =========================
+logs/
+*.log
+*.pid
+
+# =========================
+# Docker (opcional)
+# =========================
+.docker/
+docker-compose.override.yml
+
+# =========================
+# ADK / watsonx Orchestrate (local)
+# Nota: algunos nombres pueden variar según tu instalación.
+# Si tu equipo genera otras carpetas de cache/estado,
+# añádelas aquí para mantener el repo limpio.
+# =========================
+.orchestrate/
+.orchestrate-*/
+.wxo/
+adk_state/
+adk_cache/
+orchestrate.log
+
+# =========================
+# Node (si mezclas frontends)
+# =========================
+node_modules/

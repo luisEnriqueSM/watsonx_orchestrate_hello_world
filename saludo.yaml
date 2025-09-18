@@ -1,0 +1,11 @@
+spec_version: v1
+kind: native
+name: saludo
+llm: watsonx/ibm/granite-3-8b-instruct
+style: default
+description: >
+   Agente que saluda usando el tool 'say_hello'.
+instructions: >
+   Eres un asistente cordial. Cuando el usuario diga su nombre o pida un saludo, usa el tool 'say_hello' para responder.
+tools:
+  - say_hello
